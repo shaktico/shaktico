@@ -1,21 +1,31 @@
-## Hi there 👋
-
 <h1 align="center">Hi 👋, I'm Shakti Singh Rajput</h1>
 
-<h3 align="center">Power BI | SQL Server | Data Analytics | Business Intelligence</h3>
+<h3 align="center">Power BI | SQL Server | Data Analytics | Advanced Excel</h3>
 
-### 👨‍💻 About Me
+---
 
-- 📊 Experienced in data analysis, dashboard development and business reporting.
-- 📈 Skilled in transforming raw data into meaningful business insights using Power BI, SQL Server and Advanced Excel.
-- ☁️ Experienced with AWS services including RDS, S3, IAM and VPC.
+###  About Me
+
+- 📊 I enjoy working with data to solve business problems and create meaningful insights.
+- 📈 Experienced in building interactive Power BI dashboards, writing SQL queries, and analyzing business data.
+- 📋 Skilled in Power BI, Microsoft SQL Server, Advanced Excel, DAX, Power Query, and AWS.
 - 📍 Hyderabad, Telangana, India
 
-### 📫 Connect
+---
 
-📧 **shaktisinghco1@gmail.com**
+###  Technical Skills
 
-🔗 **LinkedIn:** https://www.linkedin.com/in/shakti-singh-95860b3ab<!--
+- Power BI
+- Microsoft SQL Server
+- Advanced Excel
+- DAX
+- Power Query
+- AWS (RDS, S3, IAM, VPC)
 
-- ⚡ Fun fact: ...
--->
+---
+
+### 📫 Connect with Me
+
+📧 **Email:** shaktisinghco1@gmail.com
+
+🔗 **LinkedIn:** https://www.linkedin.com/in/shakti-singh-95860b3ab
